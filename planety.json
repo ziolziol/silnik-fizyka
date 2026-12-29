@@ -1,0 +1,6 @@
+[
+  {"nazwa": "Ziemia", "g": 9.81},
+  {"nazwa": "Księżyc", "g": 1.62},
+  {"nazwa": "Mars", "g": 3.71},
+  {"nazwa": "Jowisz", "g": 24.79}
+]
